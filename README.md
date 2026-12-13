@@ -15,7 +15,7 @@ channel, not by how big the channel is.
 
 ## Install
 
-Paste this into Claude:
+Paste this into Claude:kkk
 
 ```
 https://github.com/Jakeschincariol/youtube-agent-skill
